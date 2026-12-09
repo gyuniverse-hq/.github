@@ -53,7 +53,7 @@ GYUNIVERSE는 다양한 분야의 문제를 탐구하고 데이터, AI, 소프�
 
 [Project Repository · VISHUE](https://github.com/gyuniverse-hq/SKN34-Final-Project-VISHUE)
 
-### [Bid Change Validator](https://github.com/gyuniverse-hq/bid-change-validator)
+### Bid Change Validator
 
 **SK Networks Family AI Camp 34기 · 3rd Project**  
 2026.09
