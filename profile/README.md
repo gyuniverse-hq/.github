@@ -53,7 +53,7 @@ GYUNIVERSE는 다양한 분야의 문제를 탐구하고 데이터, AI, 소프�
 
 [Project Repository · VISHUE](https://github.com/gyuniverse-hq/SKN34-Final-Project-VISHUE)
 
-### Bid Change Validator
+### [Bid Change Validator](https://github.com/gyuniverse-hq/bid-change-validator)
 
 **SK Networks Family AI Camp 34기 · 3rd Project**  
 2026.09
@@ -73,11 +73,11 @@ GYUNIVERSE는 다양한 분야의 문제를 탐구하고 데이터, AI, 소프�
 
 <table>
   <tr>
-    <td align="center" width="140"><b>김재현</b></td>
+    <td align="center" width="140"><a href="https://github.com/kim-4480"><b>김재현</b></a></td>
     <td align="center" width="140"><a href="https://github.com/4hglee-ops"><b>이홍규</b></a></td>
-    <td align="center" width="140"><b>전진환</b></td>
-    <td align="center" width="140"><b>정예린</b></td>
-    <td align="center" width="140"><b>황수빈</b></td>
+    <td align="center" width="140"><a href="https://github.com/dfs32dfs"><b>전진환</b></a></td>
+    <td align="center" width="140"><a href="https://github.com/yerin816"><b>정예린</b></a></td>
+    <td align="center" width="140"><a href="https://github.com/subinss838"><b>황수빈</b></a></td>
   </tr>
 </table>
 
@@ -162,14 +162,11 @@ GYUNIVERSE는 다양한 분야의 문제를 탐구하고 데이터, AI, 소프�
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
 
-```mermaid
-flowchart TD
-    A["기획 및 요구사항 정의 · Notion / Figma"]
-    B["작업 계획 및 관리 · Jira / Discord"]
-    C["개발 및 코드 리뷰 · Git / GitHub"]
-    D["검증 및 기록 · Test / Documentation"]
-    A --> B --> C --> D
-```
+### Workflow Snapshot
+
+> **Notion / Figma** → **Jira / Discord** → **Git / GitHub** → **Test / Documentation**
+>
+> 기획부터 작업 관리, 개발, 검증과 기록까지 일관된 협업 흐름으로 진행합니다.
 
 ---
 
